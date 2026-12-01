@@ -10,14 +10,14 @@
 <rect x="0.5" y="0.5" width="399" height="203" rx="12" fill="none" stroke="#3d444d"/>
 <text class="title" x="24" y="40">Languages</text>
 <clipPath id="bar"><rect x="24" y="58" width="352" height="10" rx="5"/></clipPath>
-<g clip-path="url(#bar)"><rect x="24.00" y="58" width="153.78" height="10" fill="#3178c6"/>
-<rect x="179.78" y="58" width="76.80" height="10" fill="#3572A5"/>
-<rect x="258.58" y="58" width="57.85" height="10" fill="#00B4AB"/>
-<rect x="318.43" y="58" width="18.08" height="10" fill="#e34c26"/>
-<rect x="338.51" y="58" width="15.99" height="10" fill="#f34b7d"/>
-<rect x="356.50" y="58" width="3.72" height="10" fill="#f1e05a"/>
-<rect x="362.22" y="58" width="3.07" height="10" fill="#7355dd"/>
-<rect x="367.30" y="58" width="6.70" height="10" fill="#3d444d"/></g>
+<g clip-path="url(#bar)"><rect x="24.00" y="58" width="153.76" height="10" fill="#3178c6"/>
+<rect x="179.76" y="58" width="76.87" height="10" fill="#3572A5"/>
+<rect x="258.63" y="58" width="57.71" height="10" fill="#00B4AB"/>
+<rect x="318.34" y="58" width="18.32" height="10" fill="#e34c26"/>
+<rect x="338.66" y="58" width="15.95" height="10" fill="#f34b7d"/>
+<rect x="356.60" y="58" width="3.71" height="10" fill="#f1e05a"/>
+<rect x="362.31" y="58" width="3.06" height="10" fill="#7355dd"/>
+<rect x="367.37" y="58" width="6.63" height="10" fill="#3d444d"/></g>
 <circle cx="28.5" cy="97.5" r="4.5" fill="#3178c6"/>
 <text class="label" x="40" y="102" style="fill: #f0f6fc">TypeScript</text>
 <text class="label" x="188" y="102" text-anchor="end">44.3%</text>
@@ -29,7 +29,7 @@
 <text class="label" x="188" y="128" text-anchor="end">17.0%</text>
 <circle cx="216.5" cy="123.5" r="4.5" fill="#e34c26"/>
 <text class="label" x="228" y="128" style="fill: #f0f6fc">HTML</text>
-<text class="label" x="376" y="128" text-anchor="end">5.7%</text>
+<text class="label" x="376" y="128" text-anchor="end">5.8%</text>
 <circle cx="28.5" cy="149.5" r="4.5" fill="#f34b7d"/>
 <text class="label" x="40" y="154" style="fill: #f0f6fc">C++</text>
 <text class="label" x="188" y="154" text-anchor="end">5.1%</text>
