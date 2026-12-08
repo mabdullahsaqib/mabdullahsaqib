@@ -11,13 +11,13 @@
 <text class="title" x="24" y="40">Languages</text>
 <clipPath id="bar"><rect x="24" y="58" width="352" height="10" rx="5"/></clipPath>
 <g clip-path="url(#bar)"><rect x="24.00" y="58" width="156.15" height="10" fill="#3178c6"/>
-<rect x="182.15" y="58" width="75.90" height="10" fill="#3572A5"/>
-<rect x="260.05" y="58" width="56.55" height="10" fill="#00B4AB"/>
-<rect x="318.60" y="58" width="18.11" height="10" fill="#e34c26"/>
-<rect x="338.71" y="58" width="15.60" height="10" fill="#f34b7d"/>
-<rect x="356.31" y="58" width="4.21" height="10" fill="#f1e05a"/>
-<rect x="362.52" y="58" width="2.96" height="10" fill="#7355dd"/>
-<rect x="367.48" y="58" width="6.52" height="10" fill="#d1d9e0"/></g>
+<rect x="182.15" y="58" width="75.70" height="10" fill="#3572A5"/>
+<rect x="259.85" y="58" width="56.55" height="10" fill="#00B4AB"/>
+<rect x="318.40" y="58" width="18.21" height="10" fill="#e34c26"/>
+<rect x="338.61" y="58" width="15.60" height="10" fill="#f34b7d"/>
+<rect x="356.21" y="58" width="4.21" height="10" fill="#f1e05a"/>
+<rect x="362.42" y="58" width="2.96" height="10" fill="#7355dd"/>
+<rect x="367.38" y="58" width="6.62" height="10" fill="#d1d9e0"/></g>
 <circle cx="28.5" cy="97.5" r="4.5" fill="#3178c6"/>
 <text class="label" x="40" y="102" style="fill: #1f2328">TypeScript</text>
 <text class="label" x="188" y="102" text-anchor="end">44.9%</text>
