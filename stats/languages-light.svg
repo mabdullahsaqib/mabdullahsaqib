@@ -10,13 +10,13 @@
 <rect x="0.5" y="0.5" width="399" height="203" rx="12" fill="none" stroke="#d1d9e0"/>
 <text class="title" x="24" y="40">Languages</text>
 <clipPath id="bar"><rect x="24" y="58" width="352" height="10" rx="5"/></clipPath>
-<g clip-path="url(#bar)"><rect x="24.00" y="58" width="159.69" height="10" fill="#3178c6"/>
-<rect x="185.69" y="58" width="70.26" height="10" fill="#3572A5"/>
-<rect x="257.95" y="58" width="61.95" height="10" fill="#00B4AB"/>
-<rect x="321.90" y="58" width="17.82" height="10" fill="#e34c26"/>
-<rect x="341.72" y="58" width="13.70" height="10" fill="#f34b7d"/>
-<rect x="357.42" y="58" width="4.24" height="10" fill="#f1e05a"/>
-<rect x="363.67" y="58" width="2.42" height="10" fill="#7355dd"/>
+<g clip-path="url(#bar)"><rect x="24.00" y="58" width="159.60" height="10" fill="#3178c6"/>
+<rect x="185.60" y="58" width="70.31" height="10" fill="#3572A5"/>
+<rect x="257.91" y="58" width="61.92" height="10" fill="#00B4AB"/>
+<rect x="321.83" y="58" width="17.90" height="10" fill="#e34c26"/>
+<rect x="341.73" y="58" width="13.69" height="10" fill="#f34b7d"/>
+<rect x="357.43" y="58" width="4.24" height="10" fill="#f1e05a"/>
+<rect x="363.67" y="58" width="2.41" height="10" fill="#7355dd"/>
 <rect x="368.08" y="58" width="5.92" height="10" fill="#d1d9e0"/></g>
 <circle cx="28.5" cy="97.5" r="4.5" fill="#3178c6"/>
 <text class="label" x="40" y="102" style="fill: #1f2328">TypeScript</text>
@@ -29,7 +29,7 @@
 <text class="label" x="188" y="128" text-anchor="end">18.2%</text>
 <circle cx="216.5" cy="123.5" r="4.5" fill="#e34c26"/>
 <text class="label" x="228" y="128" style="fill: #1f2328">HTML</text>
-<text class="label" x="376" y="128" text-anchor="end">5.6%</text>
+<text class="label" x="376" y="128" text-anchor="end">5.7%</text>
 <circle cx="28.5" cy="149.5" r="4.5" fill="#f34b7d"/>
 <text class="label" x="40" y="154" style="fill: #1f2328">C++</text>
 <text class="label" x="188" y="154" text-anchor="end">4.5%</text>
